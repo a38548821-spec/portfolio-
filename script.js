@@ -296,7 +296,7 @@ const TRANSLATIONS = {
     hero_status: "បើកទទួលឱកាសកម្មសិក្សា និងការងារ Junior Front-End",
     hero_greeting: "សួស្តី! ខ្ញុំឈ្មោះ",
     // You may replace this with your Khmer script name anytime
-    hero_name: "Chhoun Menghorn",
+    hero_name: "ឈួន​ ម៉េងហ៊ាន់",
     hero_role_static: "និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ (CS)",
     typing_phrases: [
       "អ្នកអភិវឌ្ឍន៍ Front-End កម្រិតដំបូង",
