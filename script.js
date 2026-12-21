@@ -274,7 +274,7 @@ const TRANSLATIONS = {
 
   km: {
     doc_title:
-      "Chhoun Menghorn | និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ (RUPP) និងអ្នកអភិវឌ្ឍន៍ Front-End",
+      "ឈួន​ ម៉េងហ៊ាន់ | និស្សិតវិទ្យាសាស្ត្រកុំព្យូទ័រ (RUPP) និងអ្នកអភិវឌ្ឍន៍ Front-End",
     skip_link: "រំលងទៅខ្លឹមសារសំខាន់",
 
     // Navbar
